@@ -14,7 +14,7 @@
 
 ### About Me
 - Final-year Computer Science Engineering Student at **Université de Technologie de Compiègne (UTC)**, majoring in **Artificial Intelligence & Data**.
-- I bridge **Data Engineering** (building resilient distributed data pipelines and storage architectures) with **AI Engineering** (ML, DL, multimodal models, vector search, serving APIs, and MLOps).
+- I bridge **Data Engineering** (building resilient distributed data pipelines and storage architectures) with **AI Engineering** (ML, DL, LLMs, RAG, multimodal models, vector search, serving APIs, and MLOps).
 - Passionate about clean code, strict static typing (`mypy`), automated testing (`pytest`), and containerized deployments.
 
 ---
@@ -23,7 +23,7 @@
 
 | Domain | Technologies & Frameworks |
 |---|---|
-| **Data Engineering** | PySpark, dbt, SQL, Snowflake, Databricks, PostgreSQL, Redis |
+| **Data Engineering** | PySpark, dbt, SQL, Snowflake, Databricks, PostgreSQL, Redis, LLMs, RAG |
 | **AI & Machine Learning** | PyTorch, Hugging Face, Multimodal CLIP, ChromaDB, OpenCV, Scikit-Learn |
 | **Backend & Serving** | FastAPI, Uvicorn, RESTful APIs |
 | **DevOps & Tooling** | Docker, Git, CI/CD (GitLab CI, GitHub Actions), Ruff, Mypy (`strict`), Pytest |
@@ -55,9 +55,3 @@ mondiales (Paris, New York, Shanghai...).
 - Pipeline incrémental avec dbt et Snowflake : réduction de 65% du temps de calcul analytique et dashboards décisionnels dans PowerBI.
 
 ---
-
-### GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TrAChg&show_icons=true&theme=tokyonight&hide_border=true" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrAChg&layout=compact&theme=tokyonight&hide_border=true" width="48%">
-</p>
