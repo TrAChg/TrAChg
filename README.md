@@ -33,6 +33,13 @@
 
 ### Featured Projects
 
+#### [Personal AI-Copilot](https://github.com/TrAChg/personal-ai-copilot)
+*Agentic AI, Hybrid RAG.*
+- **Stack**: Python, ChromaDB, GraphRAG, RAPTOR, React, TypeScript, SQLite.
+- Multi-scale hybrid RAG combining ChromaDB and 3-tier RAPTOR trees (Leaf $\rightarrow$ Cluster $\rightarrow$ Root) under 15 ms.
+- Semantic heading-aware Markdown chunker for large files (up to 2 MB+).
+- Autonomous 5-stage gatekeeper pipeline (Code $\rightarrow$ Test $\rightarrow$ Review $\rightarrow$ WebAudit $\rightarrow$ Deploy): +56\% reliability
+  
 #### [GallicaLens — Multimodal Semantic Search for Historical Archives](https://github.com/TrAChg/news-search)
 *End-to-end AI & Data Engineering platform to discover and semantically search French newspaper illustrations.*
 - **Stack**: FastAPI, PyTorch, ChromaDB, OpenCV, Multilingual CLIP ViT-B/32, Vanilla CSS.
